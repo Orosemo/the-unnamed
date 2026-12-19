@@ -84,3 +84,5 @@ We currently have a settingsmenu with a General (Window settings), SFX/Music and
 
 ## Thanks
 - [pixelfranek](https://pixelfranek.itch.io/free-textures-of-light) for the light textures
+
+Does the webhook work?
